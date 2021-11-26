@@ -1,0 +1,8 @@
+<ol>
+	<li>When electing leaders, discuss the qualities of good leaders, and particularly those qualities needed in collective leadership for this particular time, situation and mission. Do not discuss individual names – only the qualities a leader should have and our collective leadership responsibilities.</li>
+	<li>Reflect (think deeply) about the qualities needed in those chosen for leaders in the situation. Then think about who best combines those qualities from among the circle and community; consider everyone.</li>
+	<li>Before a decision is made the council tries to make sure that enough information is gathered, before making a decision. Decision will be not made while gathering information.</li>
+	<li>Without the least trace of prejudice and with an open and loving heart, ask the „Creator“ (or however we designate a higher power or source of inspiration) to guide you to make the best choice.</li>
+	<li>Once a council has decided something in unity, respect demands that no one speaks secretly against what has been decided. If the council has made an error, that error will become apparent to everyone in its own time. A decision of the collective is a decision of everyone. When decisions are made it will get put in action with the total wholehearted support of the entire collective even if someone doesn’t fully agree.</li>
+	<li>Everyone in the community must give their wholehearted and unreserved support to the chosen leaders. No one should speak secretly against those elected. Rather, everyone should now rally behind the leaders, pray for them, share their best ideas and insights with them and cooperate to ensure the success of everyone.</li>
+</ol>
